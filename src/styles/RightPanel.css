@@ -1,0 +1,125 @@
+.right-panel{
+    flex:2.3;
+
+    align-self:stretch;
+
+    background:#fff;
+    border-radius:18px;
+
+    padding:40px;
+
+    display:flex;
+    flex-direction:column;
+
+    gap:50px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.06);
+}
+
+/* -------------------- */
+
+.section{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+/* -------------------- */
+
+.section-title{
+
+    font-size:12px;
+
+    letter-spacing:3px;
+
+    color:#9A9A9A;
+
+    font-weight:600;
+
+}
+
+/* -------------------- */
+
+.meeting-card{
+
+    border:1px solid #DADCFB;
+
+    border-radius:16px;
+
+    padding:24px;
+
+    background:#FAFAFF;
+
+}
+
+.meeting-card h2{
+
+    font-size:34px;
+
+    font-weight:500;
+
+    margin-bottom:20px;
+
+    color:#2A2A2A;
+
+}
+
+.meeting-info{
+
+    display:flex;
+
+    gap:24px;
+
+    color:#777;
+
+    font-size:15px;
+
+}
+
+/* -------------------- */
+
+.next-card{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 24px;
+
+    border-radius:14px;
+
+    background:#F8F8F8;
+
+}
+
+.next-card h3{
+
+    font-size:22px;
+
+    margin-bottom:8px;
+
+    font-weight:500;
+
+}
+
+.next-card p{
+
+    color:#888;
+
+    font-size:14px;
+
+}
+
+.arrow{
+
+    font-size:28px;
+
+    color:#9A9A9A;
+
+}

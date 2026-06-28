@@ -1,0 +1,47 @@
+/* ================= Global Reset ================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Inter, sans-serif;
+    background:#F5F6FB;
+}
+
+/* ================= App ================= */
+
+.app{
+    width:100%;
+    min-height:100vh;
+    background:#F5F6FB;
+
+    display:flex;
+    flex-direction:column;
+}
+
+/* Your existing styles... */
+.content{
+    display:flex;
+    gap:24px;
+    padding:24px;
+    flex:1;
+}
+
+/* ...all your other CSS */
+
+/* ================= Responsive ================= */
+
+@media(max-width:1000px){
+
+    .content{
+        flex-direction:column;
+    }
+
+    .left-panel,
+    .right-panel{
+        width:100%;
+    }
+}

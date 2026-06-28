@@ -1,0 +1,173 @@
+.timeline {
+
+    background: white;
+    margin: 24px;
+    padding: 18px 28px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,.05);
+
+}
+
+/* ================= Legend ================= */
+
+.legend {
+
+    display: flex;
+    justify-content: flex-end;
+    gap: 20px;
+    margin-bottom: 16px;
+
+}
+
+.legend-item {
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 12px;
+    color: #777;
+
+}
+
+.occupied,
+.free {
+
+    width: 10px;
+    height: 10px;
+    border-radius: 2px;
+
+}
+
+.occupied {
+
+    background: #5D5FEF;
+
+}
+
+.free {
+
+    background: #E4E6EF;
+
+}
+
+/* ================= Timeline ================= */
+
+.track {
+
+    position: relative;
+
+    display: grid;
+    grid-template-columns: repeat(12,1fr);
+
+    gap: 2px;
+
+    height: 28px;
+
+}
+
+/* ================= Hour Blocks ================= */
+
+.hour-block {
+
+    background: #E4E6EF;
+    border-radius: 3px;
+
+}
+
+/* ================= Meetings ================= */
+
+
+
+   .meeting-block {
+
+    position: absolute;
+
+    top: 2px;
+
+    height: 24px;
+
+    border-radius: 4px;
+
+    z-index: 10;
+
+    transition: all .3s ease;
+
+    background-size: calc(100% / 3) 100%;
+
+}
+
+.future {
+
+    background: #A8A6F8;
+
+}
+
+.current {
+
+    background: #5D5FEF;
+
+}
+
+.meeting-block:hover {
+
+    transform: scaleY(1.08);
+
+    cursor: pointer;
+
+}
+
+/* ================= Current Time ================= */
+
+.current-time-line {
+
+    position: absolute;
+
+    left: 74%;
+
+    top: -6px;
+
+    width: 2px;
+
+    height: 40px;
+
+    background: #202020;
+
+    z-index: 20;
+
+    pointer-events: none;
+
+}
+
+.current-time-dot {
+
+    position: absolute;
+
+    width: 8px;
+
+    height: 8px;
+
+    background: #202020;
+
+    border-radius: 50%;
+
+    left: 50%;
+
+    top: -3px;
+
+    transform: translateX(-50%);
+
+}
+
+/* ================= Time Labels ================= */
+
+.time-scale {
+
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+
+    font-size: 11px;
+    color: #8B8B8B;
+    font-weight: 500;
+
+}

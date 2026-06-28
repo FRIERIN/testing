@@ -1,0 +1,37 @@
+.tabs{
+    margin:20px 24px 0;
+
+    background:white;
+
+    border-radius:14px;
+
+    padding:0 28px;
+
+    height:60px;
+
+    display:flex;
+    align-items:center;
+    gap:28px;
+
+    box-shadow:0 5px 18px rgba(0,0,0,.05);
+}
+
+.tabs button{
+
+    border:none;
+
+    background:none;
+
+    cursor:pointer;
+
+    font-size:15px;
+
+    color:#888;
+}
+
+.active-tab{
+
+    color:#5d5fef !important;
+
+    border-bottom:3px solid #5d5fef;
+}

@@ -1,0 +1,35 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 32px;
+
+  border-bottom: 1px solid #e5e7eb;
+
+  background: white;
+}
+
+.header-left h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.header-left p {
+  margin-top: 6px;
+  color: #777;
+}
+
+.header-right {
+  text-align: right;
+}
+
+.header-right h1 {
+  margin: 0;
+  font-size: 34px;
+}
+
+.header-right p {
+  margin-top: 6px;
+  color: gray;
+}
